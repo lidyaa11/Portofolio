@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <style>
+        body{
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            background-image: url(background.jpg);
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+      background-color: #f782b181;
+      color: white;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-direction: column;
+      gap: 30px;
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    .navbar ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+     .navbar li {
+      margin: 0 10px;
+    }
+
+    .navbar a {
+      color: #ffffff;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .navbar a:hover{
+       color: #8d204cbe;
+    }
+
+
+    .content {
+      padding: 30px;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #8a3255ae;
+    box-shadow: 0 8px 20px rgba(69, 11, 37, 0.707); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .profile-img:hover{
+      transform: scale(1.05);
+      box-shadow: 0 12px 28px rgba(234, 228, 230, 0.799);
+    }
+
+    .name{
+      font-size: 22px;
+      font-weight: 700;
+      color: #8d204cec;
+      margin-top: 15px;
+    }
+
+    .profession{
+      font-size: 18px;
+      font-weight: 600;
+      color: #555;
+      margin-top: 5px;
+    }
+
+    .tagline{
+      font-size: 16px;
+      font-style: italic;
+      color: #1e171a;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+
+    footer {
+      background-color: #fc9bc2f5;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      position: fixed; 
+      bottom: 0;
+      width: 100%;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #7c2849;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="navbar">
+    <div><a style="color: #8d204cbe;">Menu</a></div>
+    <ul>
+        <li><a href="Home.html" style="font-size: 20px;" class="a">Home</a></li>
+        <li><a href="About.html" style="font-size: 20px;"  class="a">About</a></li>
+        <li><a href="Skills.html" style="font-size: 20px;"  class="a">Skills</a></li>
+        <li><a href="Works.html" style="font-size: 20px;"  class="a">Works</a></li>
+        <li><a href="Contact.html" style="font-size: 20px;"  class="a">Contact</a></li>
+    </ul></div>
+
+    <div class="content">
+        <img src="profil.jpg" class="profile-img">
+        <p class="name">Hello! I'm Lidya</p>
+        <p class="profession">Student | Learner</p>
+        <p class="tagline">"Passion for Coding"</p>
+
+    </div>
+
+    <footer>
+    &copy; 2025 Website Saya. Hak Cipta Dilindungi. | 
+    Dibuat dengan ❤ oleh <a href="#">Lidya Tasriani BR Harahap</a>
+  </footer>
+    
+</body>
+</html>

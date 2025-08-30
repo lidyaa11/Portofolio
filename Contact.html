@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body{
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            background-image: url(background.jpg);
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+      background-color: #f782b181;
+      color: white;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-direction: column;
+      gap: 30px;
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    .navbar ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+     .navbar li {
+      margin: 0 10px;
+    }
+
+    .navbar a {
+      color: #ffffff;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .navbar a:hover{
+       color: #8d204cbe;
+    }
+
+
+            .contact-container{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .contact-container h2{
+            font-size: 28px;
+            margin-bottom: 25px;
+            color: #8d204cbe;
+            border-bottom: 3px solid rgba(99, 14, 66, 0.6);
+            display: inline-block;
+            padding-bottom: 8px;
+            font-family: Georgia, serif;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0,0.1);
+        }
+
+        .contact-container h2::before {
+            content: "✉ ";
+            font-size: 28px;
+        }
+
+        .social-links{
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .social-links a{
+            font-size: 20px;
+            color: rgb(53, 69, 120);
+            transition: color 0.3s ease, transform 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+
+        .social-links a:hover{
+            color: black;
+            transform: scale(1.2);
+        }
+        
+        footer {
+      background-color: #fc9bc2f5;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      position: fixed; 
+      bottom: 0;
+      width: 100%;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #7c2849;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="navbar">
+    <div><a style="color: #8d204cbe;">Menu</a></div>
+    <ul>
+        <li><a href="Home.html" style="font-size: 20px;" class="a">Home</a></li>
+        <li><a href="About.html" style="font-size: 20px;"  class="a">About</a></li>
+        <li><a href="Skills.html" style="font-size: 20px;"  class="a">Skills</a></li>
+        <li><a href="Works.html" style="font-size: 20px;"  class="a">Works</a></li>
+        <li><a href="Contact.html" style="font-size: 20px;"  class="a">Contact</a></li>
+    </ul></div>
+
+    <div class="contact-container">
+        <h2>Contact Me</h2>
+        <p style="font-size: 20px;">Hubungi saya melalui media sosial berikut :</p>
+
+        <div class="social-links">
+            <a href="https://wa.me/081377285730" target="_blank"><i class="fab fa-whatsapp"></i>WhatsApp</a>
+            <a href="https://instagram.com/lidyatsrni" target="_blank"><i class="fab fa-instagram"></i>Instagram</a>
+        </div>
+    </div>
+
+    <footer>
+    &copy; 2025 Website Saya. Hak Cipta Dilindungi. | 
+    Dibuat dengan ❤ oleh <a href="Home.html">Lidya Tasriani BR Harahap</a>
+  </footer>
+    
+</body>
+</html>
